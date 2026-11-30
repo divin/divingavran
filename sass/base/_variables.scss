@@ -1,41 +1,23 @@
+// Design tokens: the kohaku design system (vendored as a submodule),
+// aliased to the historical $color-* Sass names used across this project.
+//
+// The kohaku token file (loaded in main.scss) emits CSS custom properties
+// for the three themes (paper / dusk / coal) on :root and
+// html[data-theme="..."]; the aliases below are plain indirections, so they
+// follow the active theme.
+//
+// The site's default theme is set via zola.toml [extra] theme.
+
 // Typography
 $font-body: "Lato", sans-serif;
 
-$themes: (
-    "default": (
-        "color-bg": #242121,
-        "color-surface": #3f3d3d,
-        "color-border": #8a8786,
-        "color-text": #e6e1df,
-        "color-text-muted": #9c9593,
-        "color-text-inverse": #242121,
-        "color-primary": #f05a28,
-        "color-primary-hover": #ff7447,
-        "color-primary-active": #d94d20,
-    ),
-);
-
-:root {
-    @each $key, $value in map-get($themes, "default") {
-        --#{$key}: #{$value};
-    }
-}
-
-@each $theme-name, $theme-colors in $themes {
-    html[data-theme="#{$theme-name}"] {
-        @each $key, $value in $theme-colors {
-            --#{$key}: #{$value};
-        }
-    }
-}
-
-// Sass aliases for CSS vars
-$color-bg: var(--color-bg);
-$color-surface: var(--color-surface);
-$color-border: var(--color-border);
-$color-text: var(--color-text);
-$color-text-muted: var(--color-text-muted);
-$color-text-inverse: var(--color-text-inverse);
-$color-primary: var(--color-primary);
-$color-primary-hover: var(--color-primary-hover);
-$color-primary-active: var(--color-primary-active);
+// Sass aliases for the kohaku CSS custom properties
+$color-bg: var(--bg);
+$color-surface: var(--surface);
+$color-border: var(--border);
+$color-text: var(--ink);
+$color-text-muted: var(--muted);
+$color-text-inverse: var(--accent-contrast);
+$color-primary: var(--accent);
+$color-primary-hover: var(--accent-hover);
+$color-primary-active: var(--accent-active);
