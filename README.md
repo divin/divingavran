@@ -29,7 +29,7 @@ The site is built and published automatically: on every push to `main`, GitHub A
 
 ## 📄 License
 
-Licensed under the [GNU General Public License v3.0](LICENSE) — you may use, modify, and distribute this codebase with appropriate attribution. See the license file for complete details.
+Licensed under the [GNU Affero General Public License v3.0](LICENSE) — you may use, modify, and distribute this codebase, and anything building on it must share its source. See the license file for complete details.
 
 ## 📬 Contact
 
